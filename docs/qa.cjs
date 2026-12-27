@@ -1,0 +1,32 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+(async()=>{
+const browser=await chromium.launch({...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),headless:true,args:['--no-sandbox']});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+const url='http://127.0.0.1:8085/index.html';
+await page.goto(url);await page.waitForSelector('.room');assert.equal(await page.locator('.room').count(),14);
+await page.screenshot({path:'/tmp/academy-desktop.png',fullPage:true});
+await page.locator('#campus-search').fill('differential equations');assert.equal(await page.locator('.room').count(),1);
+await page.locator('.room').click();await page.waitForSelector('#reflection-text');await page.locator('#reflection-text').fill('Test reflection persists.');await page.locator('#reflection button[type=submit]').click();assert.match(await page.locator('#reflection-status').innerText(),/Saved to your journal/);
+await page.goto(url+'#journal');assert.match(await page.locator('#notes').innerText(),/Test reflection persists/);
+await page.reload();assert.match(await page.locator('#notes').innerText(),/Test reflection persists/);
+await page.locator('[data-edit]').click();await page.locator('#note-body').fill('Updated reflection');await page.locator('#note-form button[type=submit]').click();assert.match(await page.locator('#notes').innerText(),/Updated reflection/);
+await page.goto(url+'#town');await page.waitForSelector('#rain');assert.equal(await page.locator('#runoff').innerText(),'268');
+await page.locator('#green').fill('60');assert.equal(await page.locator('#runoff').innerText(),'196');
+await page.screenshot({path:'/tmp/academy-lab.png',fullPage:true});
+await page.locator('#checkpoint').click();await page.locator('[name=compare][value="20% green"]').check();await page.locator('#checkpoint').click();assert.match(await page.locator('#lab-status').innerText(),/shorter/);
+await page.locator('[name=compare][value="60% green"]').check();await page.locator('#evidence').fill('Rain and area were constant; green coverage changed.');await page.locator('#checkpoint').click();
+await page.locator('#alloc0').fill('100');await page.locator('#checkpoint').click();assert.match(await page.locator('#lab-status').innerText(),/100% or less/);await page.locator('#alloc0').fill('25');await page.locator('#checkpoint').click();
+await page.locator('#decision').fill('Test a rain garden with accessible paths and compare costs.');await page.locator('#checkpoint').click();await page.locator('#presentation').fill('More green space reduces estimated runoff in this model; validate with local data.');await page.locator('#checkpoint').click();assert.match(await page.locator('#lab-status').innerText(),/Project saved/);
+await page.goto(url+'#progress');assert.match(await page.locator('main').innerText(),/5 of 5 checkpoints/);
+await page.goto(url+'#journal');assert.match(await page.locator('#notes').innerText(),/Design a resilient town/);
+const downloadPromise=page.waitForEvent('download');await page.locator('#export').click();const download=await downloadPromise;assert.equal(download.suggestedFilename(),'eclectic-academy-journal.json');
+await page.goto(url+'#courses');await page.locator('#course-query').fill('Calculus I');assert.match(await page.locator('#course-results').innerText(),/Calculus I/);await page.getByRole('link',{name:'Calculus I',exact:true}).click();await page.locator('#save-course').click();await page.goto(url+'#journal');assert.match(await page.locator('aside').innerText(),/Calculus I/);
+await page.goto(url+'#library');await page.locator('#resource-verified').selectOption('checked');assert.equal(await page.locator('#resource-results .card').count(),4);
+await page.locator('#settings-toggle').click();await page.locator('#theme').selectOption('dark');await page.locator('#font').selectOption('large');await page.locator('#motion').check();await page.locator('#settings-close').click();await page.reload();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+await page.locator('#settings-toggle').click();await page.locator('#theme').selectOption('light');await page.locator('#font').selectOption('normal');await page.locator('#settings-close').click();
+await page.setViewportSize({width:390,height:844});await page.goto(url+'#home');await page.waitForSelector('.room');assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.screenshot({path:'/tmp/academy-mobile.png',fullPage:true});
+await page.goto(url+'#town');await page.waitForSelector('#town-stage');assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+assert.deepEqual(errors,[]);console.log('PASS: 14 spaces; keyword filtering; reflection and edit persistence; runoff math; wrong comparison and over-budget checks; project save; 5 checkpoints; export; course search / save; 4 source filters; settings persistence; mobile overflow; no JS errors.');await browser.close()
+})().catch(e=>{console.error(e);process.exit(1)});

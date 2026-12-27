@@ -1,0 +1,87 @@
+You’re right—I covered the broad categories, not the much longer list of individual courses. Here’s a fuller map. I’ve grouped related classes together so the list stays usable; the linked libraries let you search for a particular course title. OpenStax, LibreTexts, OER Commons, and the Open Textbook Library are good places to look for free textbooks and course materials across many subjects. MIT OpenCourseWare and Open Yale Courses offer course materials in many fields too. <citation src="1,3"></citation>
+
+### Writing, communication, and languages
+- **College Composition, Academic Writing, Research Writing, Business Writing, Technical Writing, Editing and Publishing:** [Purdue OWL](https://owl.purdue.edu/), [LibreTexts](https://libretexts.org/), [OpenLearn](https://www.open.edu/openlearn/).
+- **Creative Writing, English Literature, American Literature, British Literature, World Literature, Shakespeare, Children’s Literature:** [Project Gutenberg](https://www.gutenberg.org/) for public-domain reading; [Open Yale Courses](https://oyc.yale.edu/) and [OpenLearn](https://www.open.edu/openlearn/history-the-arts/free-courses) for lectures and courses.
+- **Public Speaking, Professional Communication, Argumentation and Debate, Journalism, Media Writing, Linguistics:** search [OER Commons](https://www.oercommons.org/) and [MIT OpenCourseWare](https://ocw.mit.edu/).
+- **Spanish, French, German, Italian, Japanese, Chinese, Arabic, American Sign Language, Language and Culture, Translation Studies:** [Language Transfer](https://www.languagetransfer.org/complete-courses), [Duolingo](https://www.duolingo.com/), and language resources in [OpenLearn](https://www.open.edu/openlearn/).
+
+### Mathematics and statistics
+- **College Algebra, Precalculus, Calculus I–II, Geometry, Quantitative Reasoning:** [Khan Academy](https://www.khanacademy.org/math), [OpenStax](https://openstax.org/subjects).
+- **Multivariable Calculus, Differential Equations, Linear Algebra, Discrete Mathematics, Mathematical Logic, Number Theory:** [MIT OpenCourseWare](https://ocw.mit.edu/), [Paul’s Online Math Notes](https://tutorial.math.lamar.edu/).
+- **Probability, Introductory and Applied Statistics, Biostatistics, Statistical Modeling, Operations Research, Financial Mathematics, Game Theory:** [OpenStax](https://openstax.org/subjects), [LibreTexts](https://libretexts.org/), [MIT OpenCourseWare](https://ocw.mit.edu/).
+
+### Natural and physical sciences
+- **General Biology, Cell Biology, Genetics, Human Biology, Ecology, Evolution, Microbiology, Molecular Biology, Anatomy and Physiology:** [OpenStax](https://openstax.org/subjects), [HHMI BioInteractive](https://www.biointeractive.org/).
+- **General Chemistry, Organic Chemistry, Biochemistry, Analytical Chemistry, Environmental Chemistry:** [OpenStax](https://openstax.org/subjects), [LibreTexts Chemistry](https://chem.libretexts.org/), [PhET simulations](https://phet.colorado.edu/).
+- **General Physics, Classical Mechanics, Electricity and Magnetism, Modern Physics:** [OpenStax](https://openstax.org/subjects), [MIT OpenCourseWare](https://ocw.mit.edu/), [PhET](https://phet.colorado.edu/).
+- **Astronomy, Astrophysics, Geology, Oceanography, Meteorology, Climate Science, Earth Systems Science, Environmental Science:** [NASA Learning Resources](https://www.nasa.gov/learning-resources/), [OpenStax](https://openstax.org/subjects), [PhET](https://phet.colorado.edu/).
+- **Neuroscience, Forensic Science, Scientific Research Methods:** [MIT OpenCourseWare](https://ocw.mit.edu/), [LibreTexts](https://libretexts.org/), [OER Commons](https://www.oercommons.org/).
+
+### Computer science and technology
+- **Introduction to Computer Science, Programming Fundamentals, Data Structures, Algorithms, Object-Oriented Programming:** [CS50](https://cs50.harvard.edu/x/), [MIT OpenCourseWare](https://ocw.mit.edu/).
+- **Web Development, Mobile App Development, Software Engineering:** [freeCodeCamp](https://www.freecodecamp.org/learn/), [CS50](https://cs50.harvard.edu/x/).
+- **Database Systems, Operating Systems, Computer Networks, Computer Architecture:** [MIT OpenCourseWare](https://ocw.mit.edu/), [LibreTexts](https://libretexts.org/).
+- **Cybersecurity, Digital Forensics, Artificial Intelligence, Machine Learning, Data Science, Cloud Computing:** [MIT OpenCourseWare](https://ocw.mit.edu/), [freeCodeCamp](https://www.freecodecamp.org/learn/), [OER Commons](https://www.oercommons.org/).
+- **Human-Computer Interaction, Computer Graphics, Robotics, Game Design, Technology Ethics:** [MIT OpenCourseWare](https://ocw.mit.edu/), [OER Commons](https://www.oercommons.org/).
+
+### Social sciences
+- **Developmental, Social, Cognitive, Abnormal, Personality, and Learning Psychology; Introduction to Psychology:** [OpenStax Psychology](https://openstax.org/subjects), [Open Yale Courses](https://oyc.yale.edu/).
+- **Introduction to Sociology, Social Problems, Sociology of Family, Criminology, Gender and Society, Race and Ethnicity:** [OpenStax](https://openstax.org/subjects), [LibreTexts](https://libretexts.org/).
+- **Cultural and Biological Anthropology, Archaeology:** [LibreTexts](https://libretexts.org/), [OER Commons](https://www.oercommons.org/).
+- **Microeconomics, Macroeconomics, Econometrics, Labor Economics, Behavioral Economics, Introduction to Economics:** [Marginal Revolution University](https://mru.org/), [OpenStax](https://openstax.org/subjects), [MIT OpenCourseWare](https://ocw.mit.edu/).
+- **Political Science, American Government, Comparative Politics, International Relations, Public Policy:** [OpenStax](https://openstax.org/subjects), [Open Yale Courses](https://oyc.yale.edu/), [OER Commons](https://www.oercommons.org/).
+- **Human Geography, Urban Studies, Social Work, Research Methods in Social Science:** [LibreTexts](https://libretexts.org/), [OpenLearn](https://www.open.edu/openlearn/), [OER Commons](https://www.oercommons.org/).
+
+### History, philosophy, and humanities
+- **World, U.S., European, Ancient, Medieval, and Modern History; African, Asian, Latin American, and Middle Eastern History:** [OER Project](https://www.oerproject.com/), [DocsTeach](https://docsteach.org/), [Open Yale Courses](https://oyc.yale.edu/).
+- **History of Science, Technology, and Religion; Classics; Mythology; American Studies; Cultural Studies:** [Open Yale Courses](https://oyc.yale.edu/), [OpenLearn](https://www.open.edu/openlearn/history-the-arts/free-courses), [OER Commons](https://www.oercommons.org/).
+- **Philosophy, Ethics, Logic, Political Philosophy, Philosophy of Science, Ancient Philosophy:** [Open Yale Courses](https://oyc.yale.edu/), [OpenLearn](https://www.open.edu/openlearn/), [LibreTexts](https://libretexts.org/).
+- **Religious Studies, Comparative Religion, Indigenous Studies, Holocaust Studies, Peace and Conflict Studies:** [OpenLearn](https://www.open.edu/openlearn/), [OER Commons](https://www.oercommons.org/), [Open Yale Courses](https://oyc.yale.edu/).
+
+### Business and management
+- **Introduction to Business, Accounting, Finance, Investments, Taxation, Auditing, Personal Finance:** [OpenStax](https://openstax.org/subjects), [Saylor Academy](https://learn.saylor.org/).
+- **Marketing Principles, Consumer Behavior, Digital Marketing, Marketing Research:** [Saylor Academy](https://learn.saylor.org/), [OER Commons](https://www.oercommons.org/).
+- **Management, Organizational Behavior, Human Resources, Operations, Supply Chain, Project Management:** [Saylor Academy](https://learn.saylor.org/), [Open Textbook Library](https://open.umn.edu/opentextbooks/).
+- **Entrepreneurship, International Business, Strategic Management, Business Analytics, Business Ethics, Business Law, Risk Management, Real Estate Finance:** [Saylor Academy](https://learn.saylor.org/), [Harvard’s free course catalog](https://pll.harvard.edu/catalog/free), [OER Commons](https://www.oercommons.org/).
+
+### Arts, music, and performance
+- **Art Appreciation, Art History, Drawing, Painting, Sculpture, Printmaking, Ceramics, Photography, Digital Art, Graphic Design:** [Smarthistory](https://smarthistory.org/), [Smithsonian Learning Lab](https://learninglab.si.edu/), [MoMA courses](https://www.moma.org/teaching/classes).
+- **Film Studies, Film Production, Animation:** [OER Commons](https://www.oercommons.org/), [OpenLearn](https://www.open.edu/openlearn/history-the-arts/free-courses).
+- **Music Appreciation, Music Theory, Music History, Composition, Choir, Orchestra, Jazz Studies, Piano:** [LibreTexts](https://libretexts.org/), [OpenLearn](https://www.open.edu/openlearn/), [OER Commons](https://www.oercommons.org/).
+- **Acting, Directing, Playwriting, Theater History, Stage Design, Dance, Choreography, Dance History:** [OpenLearn](https://www.open.edu/openlearn/history-the-arts/free-courses), [OER Commons](https://www.oercommons.org/).
+
+### Health, medicine, and wellness
+- **Nutrition, Human Anatomy, Human Physiology, Medical Terminology, Pathophysiology:** [OpenStax](https://openstax.org/subjects), [MedlinePlus](https://medlineplus.gov/), [OER Commons](https://www.oercommons.org/).
+- **Public Health, Epidemiology, Health Education, Health Care Systems, Health Policy, Community and Global Health:** [OpenLearn](https://www.open.edu/openlearn/), [OER Commons](https://www.oercommons.org/), [OpenStax](https://openstax.org/subjects).
+- **Health Psychology, Aging and Health, Exercise Science, Kinesiology, Sports Medicine, Athletic Training:** [OpenStax](https://openstax.org/subjects), [LibreTexts](https://libretexts.org/), [OER Commons](https://www.oercommons.org/).
+- **First Aid and CPR:** use a reputable local emergency-services or health-agency course; online reading can supplement but doesn’t replace hands-on certification.
+- **Substance Use and Society:** [OpenLearn](https://www.open.edu/openlearn/), [OER Commons](https://www.oercommons.org/).
+
+### Education
+- **Introduction to Education, Educational Psychology, Child Development, Early Childhood Education:** [OpenLearn](https://www.open.edu/openlearn/), [Open Textbook Library](https://open.umn.edu/opentextbooks/).
+- **Classroom Management, Teaching Methods, Curriculum Design, Assessment, Student Teaching:** [OER Commons](https://www.oercommons.org/), [Open Textbook Library](https://open.umn.edu/opentextbooks/).
+- **Special Education, Literacy Education, Math and Science Education, Educational Technology, Multicultural Education, Education Policy:** [OER Commons](https://www.oercommons.org/), [LibreTexts](https://libretexts.org/).
+
+### Law, justice, and public service
+- **Criminal Justice, Criminal Law, Policing, Courts, Corrections, Forensic Psychology:** [OER Commons](https://www.oercommons.org/), [Open Textbook Library](https://open.umn.edu/opentextbooks/).
+- **Constitutional Law, Civil Rights Law, Legal Research and Writing:** [Open Yale Courses](https://oyc.yale.edu/), [OER Commons](https://www.oercommons.org/).
+- **Homeland Security, Emergency Management, Public Administration, Nonprofit Management, Ethics in Criminal Justice:** [Saylor Academy](https://learn.saylor.org/), [OER Commons](https://www.oercommons.org/), [Harvard’s free course catalog](https://pll.harvard.edu/catalog/free).
+
+### Engineering and design
+- **Introduction to Engineering, Engineering Design, Electrical Circuits, Thermodynamics, Fluid Mechanics, Materials Science:** [MIT OpenCourseWare](https://ocw.mit.edu/), [Stanford Engineering Everywhere](https://see.stanford.edu/), [LibreTexts](https://libretexts.org/).
+- **Structural Analysis, Mechanical Design, Chemical, Civil, Biomedical, Aerospace, and Industrial Engineering:** [MIT OpenCourseWare](https://ocw.mit.edu/), [Stanford Engineering Everywhere](https://see.stanford.edu/).
+- **Computer-Aided Design, Manufacturing Processes, Sustainable Design, Architecture Studio, Urban Planning, Landscape Architecture:** [OER Commons](https://www.oercommons.org/), [MIT OpenCourseWare](https://ocw.mit.edu/), [LibreTexts](https://libretexts.org/).
+
+### Agriculture, environment, and food
+- **Agriculture, Soil Science, Plant Biology, Animal Science, Horticulture, Forestry, Wildlife Management, Fisheries and Aquaculture:** [FAO eLearning Academy](https://elearning.fao.org/), [OER Commons](https://www.oercommons.org/).
+- **Conservation Biology, Sustainable Agriculture, Natural Resource Management, Water Resources, Renewable Energy, Environmental Policy:** [NASA Learning Resources](https://www.nasa.gov/learning-resources/), [OpenLearn](https://www.open.edu/openlearn/), [LibreTexts](https://libretexts.org/).
+- **Food Science and Food Systems:** [FAO eLearning Academy](https://elearning.fao.org/), [OER Commons](https://www.oercommons.org/).
+
+### Hospitality and applied studies
+- **Hospitality Management, Tourism, Hotel Operations, Restaurant Management, Event Planning:** [Saylor Academy](https://learn.saylor.org/), [OpenLearn](https://www.open.edu/openlearn/), [OER Commons](https://www.oercommons.org/).
+- **Culinary Arts, Baking and Pastry:** [OER Commons](https://www.oercommons.org/), [OpenLearn](https://www.open.edu/openlearn/).
+- **Fashion Design, Textile Science, Interior Design:** [LibreTexts](https://libretexts.org/), [OER Commons](https://www.oercommons.org/), [Smithsonian Learning Lab](https://learninglab.si.edu/).
+- **Family and Consumer Sciences, Aviation, Automotive Technology, Construction Management, Real Estate, Library and Information Science, Museum Studies, Sports Management:** search [OER Commons](https://www.oercommons.org/), [LibreTexts](https://libretexts.org/), and [Open Textbook Library](https://open.umn.edu/opentextbooks/).
+
+A practical way to use this: search the course title on the linked resource, then add **“textbook,” “lecture notes,” “syllabus,”** or **“practice problems.”** Open course materials may not include instructor feedback, academic credit, or a certificate. <citation src="1,2"></citation>

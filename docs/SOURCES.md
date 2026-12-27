@@ -1,0 +1,7 @@
+# Lab source trail (2026-12-26)
+Official-source search located these pages. The Academy links to them without reproducing text or images.
+- U.S. Geological Survey, Water Science School: Surface Runoff and the Water Cycle. https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle — context for land cover and runoff. Individual media may have separate rights.
+- Environmental Protection Agency, About Green Infrastructure. https://www.epa.gov/green-infrastructure/about-green-infrastructure — context for stormwater and green infrastructure.
+- OpenStax, Introductory Statistics 2e, Chapter 2 introduction. https://openstax.org/books/introductory-statistics-2e/pages/2-introduction — graphing and descriptive statistics. Preface states CC BY-NC-SA 4.0; link only.
+- OpenStax, Principles of Economics 3e, Preface. https://openstax.org/books/principles-economics-3e/pages/preface — economics study context; check current reuse terms.
+The coefficients, rainfall, land area and funding in the lab are fictional teaching assumptions created for this prototype. They were not taken from these sources and are not validated engineering estimates. The original supplied mapping is preserved as an internal reference with its original citation placeholders. All other provider records are candidates; verify exact course, fee, registration and licensing terms before any republication or credential claims.
